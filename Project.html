@@ -105,16 +105,49 @@
       <section class="previews" aria-label="Static demonstrations">
         <details id="add-expense" class="card preview-panel">
           <summary><span><span class="summary-icon" aria-hidden="true">+</span><strong>Add expense</strong> <small>&mdash; form preview</small></span><span class="chevron" aria-hidden="true">&#8964;</span></summary>
-          <div class="expense-form" role="group" aria-label="Static add expense form preview">
-            <div class="form-grid">
-              <label>Amount<input type="text" placeholder="$0.00" inputmode="decimal" /></label>
-              <label>Category<select><option>Choose a category</option><option>Groceries</option><option>Dining</option><option>Transport</option><option>Home</option><option>Health</option><option>Shopping</option><option>Fun</option><option>Bills</option><option>Other</option></select></label>
-              <label>Date<input type="date" value="2026-11-24" /></label>
-              <label>Repeats<select><option>Does not repeat</option><option>Weekly</option><option>Monthly</option></select></label>
-            </div>
-            <label>Note<input type="text" placeholder="What was this for?" /></label>
-            <button type="button" disabled>Save expense &mdash; demo</button>
-          </div>
+         
+<form class="expense-form" aria-label="Add expense form">
+    <div class="form-grid">
+        <label>Amount
+            <input type="text" placeholder="$0.00"
+                inputmode="decimal" required />
+        </label>
+
+        <label>Category
+            <select required>
+                <option value="">Choose a category</option>
+                <option>Groceries</option>
+                <option>Dining</option>
+                <option>Transport</option>
+                <option>Home</option>
+                <option>Health</option>
+                <option>Shopping</option>
+                <option>Fun</option>
+                <option>Bills</option>
+                <option>Other</option>
+            </select>
+        </label>
+
+        <label>Date
+            <input type="date" value="2026-11-24" required />
+        </label>
+
+        <label>Repeats
+            <select>
+                <option>Does not repeat</option>
+                <option>Weekly</option>
+                <option>Monthly</option>
+            </select>
+        </label>
+    </div>
+
+    <label>Note
+        <input type="text" placeholder="What was this for?" />
+    </label>
+
+    <button type="submit">Save expense</button>
+</form>
+
         </details>
 
         <details id="ask-spendelora" class="card preview-panel chat-panel">
@@ -133,6 +166,6 @@
       <span>Add expense</span>
     </a>
 
-    <script src="project.js" defer></script>
+    <script src="Project.js" defer></script>
  </body>
 </html>
