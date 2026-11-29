@@ -1,10 +1,23 @@
-<<<<<<< HEAD
-# Spendelora static prototype
+# Spendelora Expense Tracker
 
-Open `index.html` directly in any modern browser. A local server such as VS Code Live Server is optional, not required.
+CSCE 3420 - Group Project
 
-This is an HTML and CSS only visual prototype. The totals, chart, budget bars, expenses, form, and chat are hardcoded sample content for November 2026. The Add expense form and Ask Spendelora conversation are clearly marked previews; disabled controls do not save data, submit a form, or provide live AI responses.
-=======
-# Spendelora_Expense_Tracker
-CSCE 3420 - Project
->>>>>>> e276ab4f6434a873c7d2f16e7dc72556e6b5d9e8
+Spendelora is an expense tracking web application designed to help users
+manage their spending, monitor budgets, and understand their expenses.
+
+## Project
+
+The application currently includes an HTML, CSS, and JavaScript frontend.
+We are developing a Node.js and Express backend with a SQLite database
+to support persistent expense management through a REST API.
+
+## Running the Application
+
+The application will be run through a local Node.js server once the
+backend setup is complete.
+
+## Development
+
+- Frontend: HTML, CSS, JavaScript
+- Backend: Node.js and Express
+- Database: SQLite
