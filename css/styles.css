@@ -99,3 +99,106 @@ button:disabled, input:disabled { cursor: not-allowed; }
 @media (max-width: 520px) { .site-header { min-height: 79px; padding: 13px 14px; }.brand-logo { width: 162px; height: 55px; }.brand-logo img { top: -74px; left: -20px; width: 202px; }.dashboard { padding: 1px 12px 94px; gap: 14px; }.column, .previews { gap: 14px; }.card { padding: 20px; }.total-card { min-height: 207px; padding: 25px; }.stat-grid { gap: 7px; }.stat-card { min-height: 141px; padding: 13px 10px; }.stat-card strong { font-size: .94rem; }.stat-card small { font-size: .59rem; }.stat-icon { margin-bottom: 10px; }.donut-layout { align-items: flex-start; gap: 12px; }.donut { width: 135px; height: 135px; }.donut-center { width: 91px; height: 91px; }.legend { gap: 7px; }.legend li { font-size: .72rem; }.legend small { font-size: .61rem; }.previews { grid-template-columns: 1fr; }.form-grid { grid-template-columns: 1fr; }.preview-panel summary { min-height: 68px; padding: 15px 19px; }.expense-form, .chat-content { padding-right: 19px; padding-left: 19px; }.currency { display: none; }.ask-link { min-height: 38px; padding: 9px 11px; font-size: .7rem; }.bar-chart { gap: 4px; }.bar-value { transform: rotate(-45deg); transform-origin: center bottom; }.floating-add > span:last-child { display: none; }.floating-add { width: 51px; justify-content: center; padding: 8px; }.floating-add > span:first-child { width: 35px; height: 35px; } }
 @media (max-width: 360px) { .stat-card .eyebrow { font-size: .51rem; }.stat-card strong { font-size: .86rem; }.stat-card small { font-size: .55rem; }.donut-layout { flex-direction: column; align-items: center; }.legend { width: 100%; grid-template-columns: 1fr 1fr; }.legend li:last-child { grid-column: span 2; }.expense-row { grid-template-columns: 32px minmax(0, 1fr) auto; gap: 7px; }.expense-row > strong { font-size: .73rem; }.expense-row h3 { font-size: .73rem; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; }.chevron { transition: none; } }
+
+
+
+/* Expense list: API integration styling */
+.expense-row {
+    grid-template-columns: 36px minmax(0, 1fr) auto auto;
+}
+
+.expense-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.expense-actions button,
+.cancel-edit {
+    min-height: 30px;
+    padding: 5px 11px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    color: var(--berry);
+    background: var(--primary-soft);
+    font-size: 0.7rem;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.expense-actions button:hover,
+.cancel-edit:hover {
+    color: var(--primary-foreground);
+    background: var(--primary);
+}
+
+.expense-actions button:last-child {
+    color: #a33b50;
+    background: #fbe9ed;
+}
+
+.expense-actions button:last-child:hover {
+    color: white;
+    background: #b94b62;
+}
+
+/* Search and filter controls */
+.expense-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+}
+
+.expense-filters input,
+.expense-filters select {
+    min-width: 0;
+    min-height: 39px;
+    padding: 8px 10px;
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    color: var(--foreground);
+    background: var(--background);
+    font-size: 0.75rem;
+}
+
+.expense-filters input[type="search"] {
+    flex: 1 1 150px;
+}
+
+.expense-filters input[type="date"] {
+    flex: 1 1 130px;
+}
+
+.expense-filters select {
+    flex: 1 1 120px;
+}
+
+.empty-expenses,
+.form-error {
+    color: var(--muted-foreground);
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+.form-error {
+    color: #b42318;
+}
+
+/* Smaller screens */
+@media (max-width: 520px) {
+    .expense-row {
+        grid-template-columns: 32px minmax(0, 1fr) auto;
+        gap: 7px;
+    }
+
+    .expense-actions {
+        grid-column: 2 / -1;
+        margin-top: 3px;
+    }
+
+    .expense-actions button {
+        min-height: 28px;
+        padding: 4px 9px;
+    }
+}
