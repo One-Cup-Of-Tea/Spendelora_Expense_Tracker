@@ -533,7 +533,9 @@ function editExpense(id) {
         button.insertAdjacentElement("afterend", cancel);
         cancel.addEventListener("click", resetForm);
     }
-
+    const panel = form.closest("details");
+    if (panel) panel.open = true;
+    
     form.scrollIntoView({ behavior: "smooth", block: "center" });
 }
 
