@@ -75,7 +75,7 @@ app.get("/Project.js", (req, res) => {
 app.use("/css", express.static(path.join(__dirname, "css")));
 app.use("/js", express.static(path.join(__dirname, "js")));
 
-app.get("/Spendelora Logo.png", (req, res) => {
+app.get("/spendelora-logo.png", (req, res) => {
     res.sendFile(path.join(__dirname, "Spendelora Logo.png"));
 });
 
